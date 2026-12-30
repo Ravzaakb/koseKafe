@@ -1,0 +1,133 @@
+/* genel ayarlar */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5ebdc;
+    color: #3b2a1e;
+    text-align: center;
+}
+
+/* üst menü */
+header {
+    background-color: #6f4e37;
+    color: white;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover, nav a.aktif {
+    text-decoration: underline;
+    color: #ffd9a0;
+}
+
+#temaBtn {
+    margin-top: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.karsilama {
+    background-color: #d9b99b;
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+button, .buton {
+    background-color: #a0673f;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.kutular {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.kutu {
+    flex: 1;
+    min-width: 200px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #6f4e37;
+    padding: 8px;
+    width: 50%;
+}
+
+th {
+    background-color: #d9b99b;
+}
+
+input, textarea {
+    display: block;
+    width: 80%;
+    margin: 5px auto 15px auto;
+    padding: 8px;
+}
+
+footer {
+    background-color: #6f4e37;
+    color: white;
+    padding: 5px;
+    margin-top: 30px;
+}
+
+.gizli {
+    display: none;
+}
+
+/* koyu tema */
+body.koyu {
+    background-color: #2b211c;
+    color: #f5ebdc;
+}
+
+body.koyu .kutu, body.koyu table, body.koyu .karsilama, body.koyu th {
+    background-color: #4a3a30;
+}
+
+/* resimler */
+.resim, .buyuk {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.buyuk {
+    margin-bottom: 15px;
+}
+
+.kucuk {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+}
